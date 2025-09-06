@@ -1,0 +1,6 @@
+streamlit
+imaplib2
+email
+openai
+pandas
+matplotlib
